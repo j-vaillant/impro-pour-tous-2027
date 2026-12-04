@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T22:03:31Z",
+  "title": "Design System: Impro pour tous 2027",
+  "extensions": {
+    "colorMeta": {
+      "civic-navy": {
+        "role": "primary",
+        "displayName": "Bleu civique",
+        "canonical": "#0c2850",
+        "tonalRamp": ["oklch(15% 0.0808 257.9)", "oklch(28% 0.0808 257.9)", "oklch(40% 0.0808 257.9)", "oklch(52% 0.0808 257.9)", "oklch(64% 0.0808 257.9)", "oklch(76% 0.0808 257.9)", "oklch(88% 0.0808 257.9)", "oklch(95% 0.0808 257.9)"]
+      },
+      "civic-navy-raised": {
+        "role": "primary",
+        "displayName": "Bleu civique relevé",
+        "canonical": "#173a68",
+        "tonalRamp": ["oklch(15% 0.09 256.4)", "oklch(28% 0.09 256.4)", "oklch(40% 0.09 256.4)", "oklch(52% 0.09 256.4)", "oklch(64% 0.09 256.4)", "oklch(76% 0.09 256.4)", "oklch(88% 0.09 256.4)", "oklch(95% 0.09 256.4)"]
+      },
+      "ballot-coral": {
+        "role": "secondary",
+        "displayName": "Corail de bulletin",
+        "canonical": "#e94e42",
+        "tonalRamp": ["oklch(15% 0.1932 28.2)", "oklch(28% 0.1932 28.2)", "oklch(40% 0.1932 28.2)", "oklch(52% 0.1932 28.2)", "oklch(64% 0.1932 28.2)", "oklch(76% 0.1932 28.2)", "oklch(88% 0.1932 28.2)", "oklch(95% 0.1932 28.2)"]
+      },
+      "ballot-coral-dark": {
+        "role": "secondary",
+        "displayName": "Corail de bulletin sombre",
+        "canonical": "#b92f2c",
+        "tonalRamp": ["oklch(15% 0.1754 26.7)", "oklch(28% 0.1754 26.7)", "oklch(40% 0.1754 26.7)", "oklch(52% 0.1754 26.7)", "oklch(64% 0.1754 26.7)", "oklch(76% 0.1754 26.7)", "oklch(88% 0.1754 26.7)", "oklch(95% 0.1754 26.7)"]
+      },
+      "ballot-coral-hover": {
+        "role": "secondary",
+        "displayName": "Corail d’action",
+        "canonical": "#d83f36",
+        "tonalRamp": ["oklch(15% 0.1913 27.9)", "oklch(28% 0.1913 27.9)", "oklch(40% 0.1913 27.9)", "oklch(52% 0.1913 27.9)", "oklch(64% 0.1913 27.9)", "oklch(76% 0.1913 27.9)", "oklch(88% 0.1913 27.9)", "oklch(95% 0.1913 27.9)"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papier chaud",
+        "canonical": "#f7f5ef",
+        "tonalRamp": ["oklch(15% 0.0082 91.5)", "oklch(28% 0.0082 91.5)", "oklch(40% 0.0082 91.5)", "oklch(52% 0.0082 91.5)", "oklch(64% 0.0082 91.5)", "oklch(76% 0.0082 91.5)", "oklch(88% 0.0082 91.5)", "oklch(95% 0.0082 91.5)"]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Blanc bulletin",
+        "canonical": "#ffffff",
+        "tonalRamp": ["oklch(15% 0 0)", "oklch(28% 0 0)", "oklch(40% 0 0)", "oklch(52% 0 0)", "oklch(64% 0 0)", "oklch(76% 0 0)", "oklch(88% 0 0)", "oklch(95% 0 0)"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Encre",
+        "canonical": "#101923",
+        "tonalRamp": ["oklch(15% 0.024 251.6)", "oklch(28% 0.024 251.6)", "oklch(40% 0.024 251.6)", "oklch(52% 0.024 251.6)", "oklch(64% 0.024 251.6)", "oklch(76% 0.024 251.6)", "oklch(88% 0.024 251.6)", "oklch(95% 0.024 251.6)"]
+      },
+      "muted-on-navy": {
+        "role": "neutral",
+        "displayName": "Brume sur bleu",
+        "canonical": "#d7e3f0",
+        "tonalRamp": ["oklch(15% 0.022 250.2)", "oklch(28% 0.022 250.2)", "oklch(40% 0.022 250.2)", "oklch(52% 0.022 250.2)", "oklch(64% 0.022 250.2)", "oklch(76% 0.022 250.2)", "oklch(88% 0.022 250.2)", "oklch(95% 0.022 250.2)"]
+      },
+      "muted-on-paper": {
+        "role": "neutral",
+        "displayName": "Encre atténuée",
+        "canonical": "#4b5663",
+        "tonalRamp": ["oklch(15% 0.0255 252.7)", "oklch(28% 0.0255 252.7)", "oklch(40% 0.0255 252.7)", "oklch(52% 0.0255 252.7)", "oklch(64% 0.0255 252.7)", "oklch(76% 0.0255 252.7)", "oklch(88% 0.0255 252.7)", "oklch(95% 0.0255 252.7)"]
+      },
+      "civic-rule": {
+        "role": "neutral",
+        "displayName": "Filet civique",
+        "canonical": "#a9b5c2",
+        "tonalRamp": ["oklch(15% 0.0229 250.3)", "oklch(28% 0.0229 250.3)", "oklch(40% 0.0229 250.3)", "oklch(52% 0.0229 250.3)", "oklch(64% 0.0229 250.3)", "oklch(76% 0.0229 250.3)", "oklch(88% 0.0229 250.3)", "oklch(95% 0.0229 250.3)"]
+      },
+      "focus-yellow": {
+        "role": "tertiary",
+        "displayName": "Jaune de dépouillement",
+        "canonical": "#ffce4a",
+        "tonalRamp": ["oklch(15% 0.1534 87.9)", "oklch(28% 0.1534 87.9)", "oklch(40% 0.1534 87.9)", "oklch(52% 0.1534 87.9)", "oklch(64% 0.1534 87.9)", "oklch(76% 0.1534 87.9)", "oklch(88% 0.1534 87.9)", "oklch(95% 0.1534 87.9)"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Slogans héroïques courts et monumentaux." },
+      "headline": { "displayName": "Headline", "purpose": "Titres de section et appels conclusifs." },
+      "body": { "displayName": "Body", "purpose": "Lecture courante, explications et champs." },
+      "label": { "displayName": "Label", "purpose": "Notices civiques, villes, index et navigation compacte." }
+    },
+    "shadows": [
+      { "name": "campaign-sheet", "value": "0 24px 60px rgba(0, 0, 0, 0.24)", "purpose": "Soulève uniquement l’assemblée blanche du héros au-dessus du fond bleu." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Sortie vive et souple pour les états interactifs et l’arrivée d’un membre." },
+      { "name": "state-transition", "value": "180ms", "purpose": "Durée commune des survols, couleurs et micro-déplacements." },
+      { "name": "member-join", "value": "650ms", "purpose": "Dévoilement horizontal d’une nouvelle cellule d’assemblée." }
+    ],
+    "breakpoints": [
+      { "name": "compact", "value": "900px" },
+      { "name": "mobile", "value": "640px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Action principale corail pour se déclarer ou rejoindre le mouvement.",
+      "html": "<button class=\"ds-button-primary\">Je me déclare partant·e</button>",
+      "css": ".ds-button-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0.8rem 1.15rem; border: 0; border-radius: 0; background: var(--coral); color: var(--white); font-family: var(--font-body), sans-serif; font-weight: 800; cursor: pointer; transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out); } .ds-button-primary:hover { background: #d83f36; transform: translateY(-2px); } .ds-button-primary:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; } .ds-button-primary:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Light Button",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Action blanche à fort contraste sur une section bleu civique.",
+      "html": "<button class=\"ds-button-light\">Voir comment commencer</button>",
+      "css": ".ds-button-light { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0.8rem 1.15rem; border: 0; border-radius: 0; background: var(--white); color: var(--navy); font-family: var(--font-body), sans-serif; font-weight: 800; cursor: pointer; transition: transform 180ms var(--ease-out); } .ds-button-light:hover { transform: translateY(-2px); } .ds-button-light:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; } .ds-button-light:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Civic Navigation",
+      "kind": "nav",
+      "refersTo": "nav-cta",
+      "description": "Barre institutionnelle blanche avec sceau, liens sobres et appel bleu plein.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navigation principale\"><a class=\"ds-nav-brand\" href=\"#\"><span class=\"ds-nav-seal\">I</span><span>Impro pour tous</span><b>2027</b></a><span class=\"ds-nav-links\"><a href=\"#\">Le projet collectif</a><a class=\"ds-nav-cta\" href=\"#\">Rejoindre</a></span></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: 1rem 1.25rem; border-bottom: 1px solid #d5dce3; background: var(--white); color: var(--ink); font-family: var(--font-body), sans-serif; } .ds-nav a { color: inherit; font-weight: 700; text-decoration: none; } .ds-nav-brand { display: flex; align-items: center; gap: 0.65rem; color: var(--navy) !important; font-weight: 800 !important; letter-spacing: -0.02em; } .ds-nav-seal { display: grid; place-items: center; width: 2.45rem; height: 2.45rem; border: 2px solid var(--navy); border-radius: 50%; font-family: var(--font-display), sans-serif; } .ds-nav-brand b { padding: 0.15rem 0.45rem; background: var(--coral); color: var(--white); font-size: 0.82rem; letter-spacing: 0.04em; } .ds-nav-links { display: flex; align-items: center; gap: 1.5rem; } .ds-nav-links > a:hover { text-decoration: underline; text-underline-offset: 0.24em; } .ds-nav-cta { padding: 0.7rem 1rem; background: var(--navy); color: var(--white) !important; } .ds-nav a:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }"
+    },
+    {
+      "name": "Parody Notice",
+      "kind": "chip",
+      "refersTo": "parody-notice",
+      "description": "Cartouche éditorial qui établit explicitement la fiction de campagne.",
+      "html": "<span class=\"ds-parody-notice\">Campagne citoyenne fictive pour un vrai projet collectif</span>",
+      "css": ".ds-parody-notice { display: inline-block; padding: 0.4rem 0.7rem; border: 1px solid #7990aa; border-radius: 0; background: var(--navy); color: var(--muted-on-navy); font-family: var(--font-body), sans-serif; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Declaration Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Champ blanc carré intégré au panneau bleu de déclaration.",
+      "html": "<label class=\"ds-field-label\">Votre prénom<input class=\"ds-field\" placeholder=\"Camille\" /></label>",
+      "css": ".ds-field-label { display: grid; gap: 0.4rem; color: var(--white); font-family: var(--font-body), sans-serif; font-weight: 800; } .ds-field { width: 100%; min-height: 52px; padding: 0.75rem 0.9rem; border: 2px solid transparent; border-radius: 0; background: var(--white); color: var(--ink); caret-color: var(--coral); font: inherit; font-weight: 400; } .ds-field::placeholder { color: #687584; } .ds-field:hover { border-color: #7990aa; } .ds-field:focus { border-color: var(--focus); outline: 0; }"
+    },
+    {
+      "name": "Assembly Member",
+      "kind": "card",
+      "refersTo": "assembly-cell",
+      "description": "Cellule d’émargement avec initiales massives et ville en label.",
+      "html": "<article class=\"ds-member\"><span>ML</span><small>Lille</small></article>",
+      "css": ".ds-member { min-height: 155px; display: flex; flex-direction: column; justify-content: space-between; padding: 1.2rem; border: 1px solid var(--navy); border-radius: 0; background: var(--white); color: var(--navy); transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out); } .ds-member > span { font-family: var(--font-display), sans-serif; font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1; } .ds-member > small { font-family: var(--font-body), sans-serif; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; } .ds-member:hover { background: var(--navy); color: var(--white); } .ds-member:focus-within { outline: 3px solid var(--focus); outline-offset: 4px; }"
+    },
+    {
+      "name": "Declaration Panel",
+      "kind": "custom",
+      "refersTo": "declaration-panel",
+      "description": "Panneau bleu de comité qui regroupe promesse, champs et action corail.",
+      "html": "<section class=\"ds-declaration\"><h2>Je me déclare partant·e</h2><p>Pas de programme à signer. Juste l’envie de trouver un groupe en 2027.</p><button>Rejoindre le mouvement</button></section>",
+      "css": ".ds-declaration { padding: clamp(1.7rem, 4vw, 3rem); border-radius: 0; background: var(--navy); color: var(--white); font-family: var(--font-body), sans-serif; } .ds-declaration h2 { margin: 0; font-family: var(--font-display), sans-serif; font-size: clamp(2rem, 3.5vw, 3.4rem); font-weight: 400; line-height: 1; text-transform: uppercase; } .ds-declaration p { color: var(--muted-on-navy); } .ds-declaration button { width: 100%; min-height: 54px; margin-top: 1.4rem; border: 0; border-radius: 0; background: var(--coral); color: var(--white); font: inherit; font-weight: 800; cursor: pointer; transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out); } .ds-declaration button:hover { background: #d83f36; transform: translateY(-2px); } .ds-declaration button:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; } .ds-declaration button:active { transform: translateY(0); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "L’Assemblée en affiche",
+    "overview": "Le système emprunte le sérieux graphique d’une campagne nationale française pour défendre une idée volontairement plus humaine : rejoindre un groupe d’impro. Il fonctionne comme une affiche civique devenue interface, avec de grands mots d’ordre, des aplats francs, des filets administratifs et une assemblée d’initiales qui remplace la figure du candidat solitaire.\n\nLa composition est sobre, directe et chaleureuse. Elle garde une densité éditoriale maîtrisée, une géométrie rectangulaire et des contrastes nets, tandis que le corail et les formulations légèrement absurdes empêchent l’ensemble de devenir froid ou réellement partisan.",
+    "keyCharacteristics": [
+      "Affiche civique monumentale, sans iconographie électorale réaliste.",
+      "Bleu institutionnel, papier chaud et corail de bulletin.",
+      "Titres condensés en capitales, texte courant calme et très lisible.",
+      "Surfaces plates, filets francs et assemblées modulaires d’initiales.",
+      "Interaction locale qui fait du visiteur un membre visible du groupe."
+    ],
+    "rules": [
+      { "name": "The Ballot Coral Rule", "body": "Le corail signale une décision, un ralliement ou une cellule remarquable ; il ne devient jamais un fond décoratif continu sans rôle éditorial.", "section": "colors" },
+      { "name": "The Yellow Means Keyboard Rule", "body": "Le jaune appartient au focus et à la sélection afin que l’accessibilité reste immédiatement reconnaissable.", "section": "colors" },
+      { "name": "The One Display Weight Rule", "body": "Archivo Black reste à son poids natif 400 ; la hiérarchie vient de l’échelle, du cadrage et du contraste, pas d’une fausse gamme de graisses.", "section": "typography" },
+      { "name": "The Short Slogan Rule", "body": "Les capitales monumentales sont réservées aux formulations brèves ; les explications restent en Public Sans et en casse naturelle.", "section": "typography" },
+      { "name": "The Shared Edge Rule", "body": "Une grille civique est dessinée par des bordures partagées, pas par une collection de cartes flottantes séparées par des gouttières.", "section": "layout" },
+      { "name": "The One Loose Sheet Rule", "body": "Une seule surface peut sembler physiquement posée ; répéter l’ombre ou la rotation transformerait la campagne civique en collage décoratif.", "section": "elevation" },
+      { "name": "The Square Ballot Rule", "body": "Tout composant interactif ou éditorial reste à rayon nul ; le cercle est réservé au sceau de marque.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do utiliser les aplats et les filets partagés pour créer la hiérarchie avant d’ajouter un effet de profondeur.",
+      "Do garder les slogans courts, massifs et en capitales, puis revenir à Public Sans pour toute explication.",
+      "Do réserver le corail aux décisions, aux ralliements et aux exceptions visibles dans une grille.",
+      "Do maintenir un focus jaune de 3px clairement décalé sur tous les contrôles clavier.",
+      "Do représenter le collectif par des initiales, des villes et des places ouvertes plutôt que par de faux portraits ou témoignages."
+    ],
+    "donts": [
+      "Don't arrondir les boutons, champs, panneaux ou badges ; le rayon nul est une signature du système.",
+      "Don't distribuer des ombres à toutes les surfaces ; seule la feuille de tribune peut flotter.",
+      "Don't utiliser le jaune de focus comme couleur décorative ou marketing.",
+      "Don't transformer chaque bloc en carte autonome avec une gouttière : les cellules doivent partager leurs filets.",
+      "Don't laisser l’esthétique de campagne suggérer une candidature réelle ; la notice parodique et la voix collective doivent rester explicites."
+    ]
+  }
+}
